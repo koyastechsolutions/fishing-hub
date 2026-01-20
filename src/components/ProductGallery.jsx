@@ -30,13 +30,13 @@ const ProductGallery = () => {
           {products.map((product) => (
             <div
               key={product.id}
-              className="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 cursor-pointer border-2 border-nature-forest/20"
+              className="relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 cursor-pointer border-2 border-nature-forest/20 aspect-square"
               onClick={() => setSelectedImage(product)}
             >
               <img
                 src={product.image}
                 alt={product.alt}
-                className="w-full h-32 md:h-40 object-cover border-2 border-nature-forest/10"
+                className="w-full h-full object-cover rounded-xl"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end">
