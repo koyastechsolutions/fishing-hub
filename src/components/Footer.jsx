@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/917907692657', '_blank')
+    window.open('https://wa.me/919847991512', '_blank')
   }
 
   return (
@@ -28,8 +28,13 @@ const Footer = () => {
                 Kerala – 670645
               </p>
               <p>
-                <a href="tel:7907692657" className="hover:text-white transition-colors">
-                  Phone: 7907692657
+                <a href="tel:9847991512" className="hover:text-white transition-colors">
+                  Phone: 9847991512
+                </a>
+              </p>
+              <p>
+                <a href="tel:9074146619" className="hover:text-white transition-colors">
+                  Phone: 9074146619
                 </a>
               </p>
             </div>

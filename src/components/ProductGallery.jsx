@@ -10,9 +10,13 @@ const ProductGallery = () => {
     { id: 3, name: 'Fishing Net', image: '/images/fishing net.jpeg', alt: 'Durable fishing net' },
     { id: 4, name: 'Air Gun', image: '/images/air gun.jpg', alt: 'Premium air gun' },
     { id: 5, name: 'Air Pistol', image: '/images/air pistol.jpg', alt: 'High-quality air pistol' },
-    { id: 6, name: 'Camping Tent', image: '/images/camping tent.jpg', alt: 'Weather-resistant camping tent' },
     { id: 7, name: 'Camping Gear', image: '/images/camping gear.jpg', alt: 'Complete camping gear set' },
     { id: 8, name: 'Fishing Tackle Box', image: '/images/fishing tackle box.jpg', alt: 'Organized fishing tackle box' },
+    { id: 9, name: 'Archery Equipment', image: '/images/archery.webp', alt: 'Professional archery equipment' },
+    { id: 10, name: 'Bait Casting Reel', image: '/images/beit_casting_reel.png', alt: 'Premium bait casting reel' },
+    { id: 11, name: 'Dart Board', image: '/images/dart_board.webp', alt: 'Professional dart board' },
+    { id: 12, name: 'Miniature Works', image: '/images/miniature works.webp', alt: 'Miniature works and accessories' },
+    { id: 13, name: 'Safety Items', image: '/images/safety-items.jpg', alt: 'Safety equipment and gear' },
   ]
 
   return (
@@ -26,13 +30,13 @@ const ProductGallery = () => {
           {products.map((product) => (
             <div
               key={product.id}
-              className="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 cursor-pointer"
+              className="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 cursor-pointer border-2 border-nature-forest/20"
               onClick={() => setSelectedImage(product)}
             >
               <img
                 src={product.image}
                 alt={product.alt}
-                className="w-full h-48 md:h-64 object-cover"
+                className="w-full h-32 md:h-40 object-cover border-2 border-nature-forest/10"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end">

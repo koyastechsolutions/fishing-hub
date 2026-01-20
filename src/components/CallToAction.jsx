@@ -2,7 +2,7 @@ import React from 'react'
 
 const CallToAction = () => {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/917907692657', '_blank')
+    window.open('https://wa.me/919847991512', '_blank')
   }
 
   return (

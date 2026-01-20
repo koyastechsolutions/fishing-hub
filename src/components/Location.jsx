@@ -40,9 +40,14 @@ const Location = () => {
                   </svg>
                   <div>
                     <p className="font-semibold text-lg mb-1">Phone / WhatsApp</p>
-                    <a href="tel:7907692657" className="text-base md:text-lg hover:text-nature-forest transition-colors">
-                      7907692657
-                    </a>
+                    <div className="space-y-2">
+                      <a href="tel:9847991512" className="block text-base md:text-lg hover:text-nature-forest transition-colors">
+                        9847991512
+                      </a>
+                      <a href="tel:9074146619" className="block text-base md:text-lg hover:text-nature-forest transition-colors">
+                        9074146619
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
